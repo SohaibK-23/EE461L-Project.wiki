@@ -24,7 +24,7 @@ Our intention as we progress through the project is to post daily progress and i
 * **For our cloud hosting** we will be using Heroku. Based on price, it proved to be the cheapest option for our project given that it won't get a lot of traffic. It also seemed to better facilitate a more agile approach than other options like Google and have an overall lower barrier to entry for beginner. This in particular was important to our team because none of us have previous experience on this topic.
 
 ## Features Summary
-_Feature summaries are also used to mark user story issues. _
+_Feature summaries are also used to mark user story issues._
 ### SR1: PoC shall be delivered within budget and schedule constraint, with periodic updates to stakeholders.
 * Github for pushing code.
 * Slack for communication and daily meetings
