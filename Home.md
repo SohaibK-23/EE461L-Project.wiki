@@ -17,6 +17,9 @@ Our team's plan is to work on the front end and back end components of the web a
 ### Daily Scrums and Bi-Weekly Checkpoints
 Our intention as we progress through the project is to post daily progress and intended progress in our Slack channel, pulling up on calls to address issues as they arrive. We also meet via Zoom Wednesdays at 8pm and Saturdays at 10am to discuss our progress, any issues, and our general plan for the following week. A log of our discussion is kept in a shared document and tangible progress over the past 3-4 days will be uploaded to Github. During these meetings, work will be further divided to each person based on our timeline and needs.
 
+## Web Application Architecture:
+
+
 ## Our Tools of Choice:
 * **For our front end** we will be using HTML for our coding language because of past experience. Our front end team has some experience with HTML already and because the language is largely considered easy to learn by the coding community, this should allow the focus to be on executing the programming concepts we learn in class rather than on the minutiae of the specific language. Furthermore we like the built in style elements that HTML has that will help us make the web application look professionally done. To further enhance this aspect of our project, we will also be using React.js and JSX for access to better libraries. Additionally, its use of a Virtual DOM should allow page refreshes from user interactions to occur faster than just using HTML.
 * **For our backend** coding and encryption we will be using Python as the coding language and Flask as our framework. We chose this route because based on our research, Flask's process of connecting to a database seemed the most straight forward, requiring only a package and a database URL.
