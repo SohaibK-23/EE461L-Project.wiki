@@ -73,7 +73,7 @@ _Feature summaries are also used to mark user story issues._
 
 ### SR9:Have mechanism for requesting data from published data sources 
 * Using physionet to request data from published data sources.
-* (advanced, prof suggestion) Preview the first XX data in each list
+* (advanced, prof suggestion) Preview the first few data in each list
 * Web users are able to download the data in zip files.
 * (advanced) Being able to request image/ music from dataset
 
