@@ -75,7 +75,7 @@ _Feature summaries are also used to mark user story issues._
 * Using physionet to request data from published data sources.
 * (advanced, prof suggestion) Preview the first few data in each list
 * Web users are able to download the data in zip files.
-* (advanced) Being able to request image/ music from dataset
+* (advanced) Being able to request image and music from dataset
 
 ### SR10: PoC App shall a mechanism for retrieving information from the database 
 * There should be automatic update of user info and hardware availability. 
