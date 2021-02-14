@@ -6,7 +6,7 @@ Welcome to the EE461L-Project wiki!
 Our team's plan is to work on the front end and back end components of the web application in synchronicity by splitting into two teams based on experience and interest. The approach we are taking to organizing our functions is an MVC model. The front end team will largely handle the "View" portion of this model and the user perspective of the "Controller" which will connect to the back end. The back end team will handle the "Model" portion of the functionality with the two points to connection being receiving and interpreting inputs from the "Controller" and sending updates in the "Model" to the "View" in front end. These basic points of connection will be our first priority to more easily enable testing as we add new features. From there, we will address the differences in "View" based on whether a user in logged in and establish the different accessible pages that display Database management and Project management.
 ***
 
-> Conventions: Our current naming conventions for coding will be first word lowercase and subsequent words beginning with an uppercase letter. Other conventions will be added here as the need arises and discussion in Slack and bi-weekly meetings.
+> Conventions: Our current naming conventions for coding will be lowercase words and each word will be separated by an underscore. These naming conventions will be used for both functions and variables. Other conventions will be added here as the need arises and discussion in Slack and bi-weekly meetings.
 
 ## Division of Work:
 
