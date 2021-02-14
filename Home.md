@@ -10,7 +10,7 @@ Our team's plan is to work on the front end and back end components of the web a
 
 ## Division of Work:
 
-* The Front End will be handled by Sohaib and Rachel. This team will be using React.js and HTML.
+* The Front End will be handled by Sohaib and Rachel. This team will be using React.js and HTML/CSS.
 * The Back End will be handled by Yue and Mona.
 * Lian will rotate between Front End and Back End as the workload requires
 
