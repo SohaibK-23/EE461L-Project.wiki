@@ -19,6 +19,7 @@ Our intention as we progress through the project is to post daily progress and i
 
 ## Web Application Architecture:
 ![Web Application Architecture Sketch](https://github.com/sohaibi/EE461L-Project/blob/documents/461L%20Web%20Application%20Architecture.png?raw=true)
+![Overall System Flow](https://github.com/sohaibi/EE461L-Project/blob/documents/Overall_Flowchart.png)
 
 ## Our Tools of Choice:
 * **For our front end** we will be using HTML for our coding language because of past experience. Our front end team has some experience with HTML already and because the language is largely considered easy to learn by the coding community, this should allow the focus to be on executing the programming concepts we learn in class rather than on the minutiae of the specific language. Furthermore we like the built in style elements that HTML has that will help us make the web application look professionally done. To further enhance this aspect of our project, we will also be using React.js and JSX for access to better libraries. Additionally, its use of a Virtual DOM should allow page refreshes from user interactions to occur faster than just using HTML.
